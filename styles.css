@@ -732,3 +732,51 @@ main h4 {
     background-color: var(--navy);
     color: var(--white);
 }
+
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+.policy-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding: 0 7%;
+    gap: 60px;
+}
+
+.sidebar-nav {
+    position: sticky;
+    top: 24px;
+    flex: 0 0 240px;
+    width: 240px;
+}
+
+.nav-sticky {
+    display: flex;
+    flex-direction: column;
+}
+
+main.policy-content {
+    flex: 1;
+    min-width: 0; /* Prevents long text from pushing past the right edge */
+    margin: 0;
+    padding: 0 0 60px 0;
+}
+
+/* Stack vertically only on phones */
+@media (max-width: 767px) {
+    .policy-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .sidebar-nav {
+        position: static;
+        flex: none;
+        width: 100%;
+    }
+}
