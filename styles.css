@@ -819,7 +819,7 @@ main.policy-content {
 
     main.container.bg-1 > .container > .row > .col > img {
         order: 3;
-        width: 40%;
+        width: 60%;
         padding-inline: 0;
         margin: 8px auto 24px;   /* "auto" centers the image */
     }
