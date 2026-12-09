@@ -783,20 +783,18 @@ main.policy-content {
     }
 }
 
+/* Edited Contact Page for phones */
 @media (max-width: 768px) {
-
     .stack-on-mobile,
     .stack-on-mobile > tbody,
     .stack-on-mobile > tbody > tr {
         display: block;
         width: 100%;
     }
-
     .stack-on-mobile > tbody > tr > td {
         display: block;
         width: 100%;
         margin-bottom: 16px;
     }
-
 }
 
