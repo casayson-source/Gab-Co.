@@ -798,3 +798,37 @@ main.policy-content {
     }
 }
 
+/* T-shirt Page for phones */
+@media (max-width: 768px) {
+    main.container.bg-1 > .container > .row > .col {
+        display: contents;
+    }
+
+    main.container.bg-1 > .container > .row > .col > * {
+        width: 100%;
+        padding-inline: calc(var(--bs-gutter-x) * 0.5);
+    }
+
+    main.container.bg-1 #product-name {
+        order: 1;
+    }
+
+    main.container.bg-1 #product-price {
+        order: 2;
+    }
+
+    main.container.bg-1 > .container > .row > .col > img {
+        order: 3;
+        width: 40%;
+        padding-inline: 0;
+        margin: 8px auto 24px;   /* "auto" centers the image */
+    }
+
+    main.container.bg-1 > .container > .row > .col > p {
+        order: 4;
+    }
+
+    main.container.bg-1 > .container > .row > .col > div {
+        order: 5;   /* the order form: size, quantity, Order now */
+    }
+}
