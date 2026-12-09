@@ -421,7 +421,7 @@ button:focus-visible {
     }
 
     #featured .card-img-top {
-        height: 140px;
+        height: 240px;
         object-fit: contain; 
     }
 
@@ -490,7 +490,7 @@ button:focus-visible {
     }
 
     #featured .card-img-top {
-        height: 120px;
+        height: 220px;
         object-fit: contain;
     }
 
