@@ -423,7 +423,7 @@ button:focus-visible {
     #featured .card-img-top {
         height: 240px;
         object-fit: contain; 
-    } /* increased the height for featured cards and added object fit */
+    }
 
     #about .row {
         row-gap: 20px;
@@ -492,7 +492,7 @@ button:focus-visible {
     #featured .card-img-top {
         height: 220px;
         object-fit: contain;
-    } /* increased the height for featured cards and added object fit */
+    }
 
     #aboutCarousel .carousel-item img {
         height: 170px;
